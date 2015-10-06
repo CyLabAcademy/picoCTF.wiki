@@ -71,7 +71,7 @@ and `welcome_message` to the templating scope.
 You may have noticed that we used `self.random`, but we never declared this variable. This is because
 the Inheritance API introduces this for us, along with other useful fields. **Be sure to always use
 the `self.random` object as your source of randomness.** You can read the
-*Usage Tips* section of the [challenge.py Specification](/online/content/challenge-py-spec.md) to learn more
+*Usage Tips* section of the [challenge.py Specification](Challenge.py) to learn more
 about this.
 
 After the API runs `initialize`, the templating step happens. Every file in your
@@ -106,4 +106,4 @@ Now our problem is ready to be tested. As described on the
 `sudo shell_manager deploy -d directory_name` to generate a test instance,
 then run `sudo shell_manager package directory_name` to package it as a `.deb`.
 
-Click [here](PHP Web Challenge + Advanced Usage) to continue to the next example problem.
+Click [here](PHP Web Challenge and Advanced Usage) to continue to the next example problem.
