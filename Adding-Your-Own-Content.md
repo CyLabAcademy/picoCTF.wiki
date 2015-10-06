@@ -50,7 +50,7 @@ To make sure that it is running properly, you can run `sudo shell_manager status
 ## Creating a Bundle
 
 To create your own bundle of problems, you must first have them installed as described above.
-Then, create a `bundle.json` file following the specification described [here](bundle-json-spec.md).
+Then, create a `bundle.json` file following the specification described [here](Bundle.json).
 
 Now, run `sudo shell_manager bundle bundle.json` to create your bundle deb file. This can be
 distributed and installed in the same way that problems can.
