@@ -2,7 +2,7 @@
 
 This section will cover how to create your own problems and bundles for the
 picoCTF Platform. There are some step-by-step examples that you can
-follow along with on the [Example Challenges Page](examples/README.md).
+follow along with on the [Example Challenges Page](Example-Challenges).
 
 ## Creating a Problem
 
