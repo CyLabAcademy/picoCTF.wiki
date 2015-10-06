@@ -36,7 +36,7 @@ int main(int argc, char **argv){
 
 The next thing to create is the `problem.json` file. This will store information
 about the problem such as its name, category, score, and so forth. The full
-specification for this file can be found [problem-json-spec.md](here).
+specification for this file can be found [problem-json-spec.md](Problem.json).
 
 Our `problem.json` will look something like:
 
@@ -94,4 +94,4 @@ using `sudo shell_manager package BufferOverflow1`. This should create a `.deb`
 file in your current directory that can be distributed and installed
 with `sudo dpkg -i train-the-trainer-buffer-overflow-1-1.0-0.deb`.
 
-Continue to the next example problem [here](crypto.md).
+Continue to the next example problem [here](Cryptography Challenge + Intermediate Usage).
