@@ -16,7 +16,7 @@ are recognized and used by the shell\_manager.
 
 | File name | Required | Description|
 |-----------|----------|------------|
-|problem.json| yes | This file will specify the core information about the problem, including the name, category, score, and so forth. The full specification can be found [here](problem-json-spec.md)|
+|problem.json| yes | This file will specify the core information about the problem, including the name, category, score, and so forth. The full specification can be found [here](Problem.json)|
 |challenge.py| yes | This script will specify how problem generation should occur.  The full documentation for setting up this script can be found [here](challenge-py-spec.md).|
 |requirements.txt| no |  Specifies pip requirements for your problem|
 |install\_dependencies| no | A script that will be executed after installing your problem.|
