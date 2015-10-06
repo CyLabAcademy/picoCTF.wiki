@@ -60,7 +60,7 @@ receiving a connection.
 
 The `files` list specifies which files we want to copy to the deployment directory. This list
 must contain `File` objects from our API. `ProtectedFile` makes the file only readable by
-our script. To read more about our `File` classes, check out the [File Specification](/online/content/file-spec.md).
+our script. To read more about our `File` classes, check out the [File Specification](File Class Spec).
 By default, `Remote` will copy the files we specify in `program_name`, so we can safely exclude that file
 from our files list.
 
