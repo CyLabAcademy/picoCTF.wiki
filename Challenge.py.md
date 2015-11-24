@@ -43,6 +43,8 @@ Keyword Args:
                       Defaults to True.
     no_stack_protector: Specifies if the output binary should opt out of stack canaries. Only works nicely with gcc as the compiler.
                         Defaults to True.
+    aslr: Specifies if the output binary should have aslr or not. Only used if the challenge is remote.
+                        Defaults to False.
     compiler_flags: The list of any additional compiler flags to be passed. Defaults to [].
     flag_file: The name of the flag file. If it does not exist, it will be created. Defaults to flag.txt
     static_flag: A string containing the static flag. If specified, the flag generation will always return this. Defaults to None.
