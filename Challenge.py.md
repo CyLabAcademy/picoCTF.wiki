@@ -136,12 +136,15 @@ The `Remote` class is a wrapper around `Service` that wraps programs that commun
 over `stdin` and `stdout` to become remote services. It requires you to specify a field
 named `program_name`, which is the name of the executable file you wish to make remote.
 
+This subclass also supports disabling ASLR. You can set the `remove_aslr` field to
+`True` to have the remote executable run without ASLR.
 
 ```python
 from hacksport.problem import Remote, ProtectedFile
 
 class Problem(Remote):
     program_name = "myproblem.py"
+    remove_aslr = True # this makes more sense for binary exploitation challenges
     files = [ProtectedFile("flag")]
 ```
 
