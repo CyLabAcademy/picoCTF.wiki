@@ -18,7 +18,7 @@ that this method can support remote challenges.
 
 ```python
 from hacksport.problem_templates import CompiledBinary
-Problem = CompiledBinary(sources=["myproblem.c"], flag_file="key", remote=True)
+Problem = CompiledBinary(sources=["myproblem.c"], flag_file="key", aslr=True, remote=True)
 ```
 
 The full python docstring for `CompiledBinary` is shown below.
