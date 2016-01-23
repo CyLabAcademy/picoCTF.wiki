@@ -44,12 +44,13 @@ It can be installed by running `sudo dpkg -i my-problem.deb`.
 As shown above, you can run `sudo shell_manager deploy my-problem` to deploy an instance of it.
 You can use the `-n` parameter to specify the number of instances to deploy.
 To make sure that it is running properly, you can run `sudo shell_manager status -p my-problem`.
+The picoCTF-platform can be accessed to use `shell_manager` with `vagrant ssh`. 
 
 ### Enabling Problems
 
-Deployed instances/bundles are not automatically enabled on the web server. An admin must first login and visit the Admin Management page. 
+Deployed instances/bundles are not automatically enabled on the web server. An admin must first login and visit the Admin Management page. As mentioned in the [set up page](Set-Up), the first account you set up will be the site administrator.
 Under the 'Shell Server' tab, problems can be added via the 'Load Deployment' button, and the status of such problems (whether they are loaded or not) can be checked via the 'Check Status' button. 
-Problems can then be enabled or disabled for the competitors via the 'Manaage Problems' tab.
+Problems can then be enabled or disabled for the competitors via the 'Manage Problems' tab.
 
 ## Creating a Bundle
 
