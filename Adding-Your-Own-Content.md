@@ -21,7 +21,7 @@ are recognized and used by the shell\_manager.
 
 Any other files in your problem directory are placed into your deb package as-is.
 
-### Testing Your problem
+### Testing Your Problem
 
 When you think your challenge is ready, you should test it before packaging it as a deb file.
 You can run `sudo shell_manager deploy -d my-problem-dir` to generate a test instance of the
@@ -39,11 +39,17 @@ a deb package with your problem inside.
 Since your problem is now just a deb package, you can now easily share your problem with others.
 It can be installed by running `sudo dpkg -i my-problem.deb`.
 
-### Deploying instances
+### Deploying Instances
 
 As shown above, you can run `sudo shell_manager deploy my-problem` to deploy an instance of it.
 You can use the `-n` parameter to specify the number of instances to deploy.
 To make sure that it is running properly, you can run `sudo shell_manager status -p my-problem`.
+
+### Enabling Problems
+
+Deployed instances/bundles are not automatically enabled on the web server. An admin must first login and visit the Admin Management page. 
+Under the 'Shell Server' tab, problems can be added via the 'Load Deployment' button, and the status of such problems (whether they are loaded or not) can be checked via the 'Check Status' button. 
+Problems can then be enabled or disabled for the competitors via the 'Manaage Problems' tab.
 
 ## Creating a Bundle
 
