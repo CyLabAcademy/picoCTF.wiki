@@ -4,7 +4,7 @@ Currently a work in progress as everything is transferred over.
 
 # picoCTF-platform Overview
 
-The picoCTF-platform has two main components: the shell servers and the web server. The Wiki mainly provides information on [setting up the platform](Set-Up) and [adding your own challenges](../Adding-Your-Own-Content).
+The picoCTF-platform has two main components: the shell servers and the web server. The Wiki mainly provides information on [setting up the platform](Set-Up) and [adding your own challenges](Adding-Your-Own-Content).
 
 ## Shell Servers
 
