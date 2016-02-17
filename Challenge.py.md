@@ -152,6 +152,11 @@ class Problem(Remote):
 
 `FlaskApp` is a wrapper around `Service` that will run a python Flask application.
 You should specify your Flask app in a file named `server.py` and name it `app`.
+You can also specify `num_workers`, which will default to 1.
+
+A field named `flask_secret` will be created for each instance. If you use multiple
+workers, it is important that you use the same flask secret in each, so we recommend
+templating `{{flask_secret}}` into your flask app.
 
 ```python
 from hacksport.problem import FlaskApp, File, files_from_directory
@@ -166,7 +171,7 @@ class Problem(FlaskApp):
 
 `PHPApp` is a wrapper around `Service` that will start a server to run PHP or serve
 files. It takes an optional field `php_root` that defaults to `""`, which specifies
-the relative path to the root of your files.
+the relative path to the root of your files. You can also specify `num_workers`.
 
 ```python
 from hacksport.problem import PHPApp, File
