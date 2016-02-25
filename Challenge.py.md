@@ -198,7 +198,7 @@ These are accessible at `self.field_name_here`.
 | default\_user| string | The username of the unix account that will own files by default. This is configurable in the shell\_manager's `config.py`|
 | server | string | The externally-accesible hostname of this shell server. This is configurable in the shell\_manager's `config.py`|
 | directory | string | The deployment directory. This is where your files will be copied to. |
-| url\_for(source\_name, display=None, raw=False) | function | Takes a filename as a string, and returns a link to download that filename. This is most useful for templating descriptions. `display` will override the text of the link. `raw=True` will return a raw URL instead of a link. |
+| url\_for(source\_name, display=None, raw=False, pre_templated=False) | function | Takes a filename as a string, and returns a link to download that filename. This is most useful for templating descriptions. `display` will override the text of the link. `raw=True` will return a raw URL instead of a link. `pre_templated=True` will serve the file in its "pre-templated" form, provided that `PreTemplatedFile(path)` is in your `files` list (see File class docs for more information). |
 
 ### Templating
 
