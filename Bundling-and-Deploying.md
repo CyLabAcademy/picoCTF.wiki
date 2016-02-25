@@ -12,7 +12,7 @@ only a `bundle.json` file, as shown below.
 
 ```json
 {
-  "name": "Train the Trainer Sampler",
+  "name": "Problem Sampler",
   "author": "YOUR NAME HERE",
   "description": "A set of challenges created for Train the Trainer.",
   "categories": ["Binary Exploitation", "Cryptography", "Web Exploitation"],
@@ -44,7 +44,7 @@ Once you have done so, you can run `sudo shell_manager bundle bundle.json` to cr
 your bundled deb package.
 
 You should continue by installing your bundle deb package as well, using
-`sudo dpkg -i ctf-train-the-trainer-sampler-bundle-1.0-0.deb`. This will make the bundle information available
+`sudo dpkg -i ctf-problem-sampler-bundle-1.0-0.deb`. This will make the bundle information available
 to the `shell_manager`.
 
 ## Deploying the Bundle
