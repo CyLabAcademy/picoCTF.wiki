@@ -90,8 +90,8 @@ templating in our description.
   "description": "There is a crypto service running at {{server}}:{{port}}. We were able to recover the source code, which you can download at {{url_for(\"ecb.py\")}}.",
   "hints": [],
   "score" : 70,
-  "author": Your name here,
-  "organization": "Train the Trainer"
+  "author": "Your name here",
+  "organization": "Example"
 }
 ```
 
