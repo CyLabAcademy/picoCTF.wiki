@@ -113,8 +113,8 @@ For our `problem.json`, let's use the following:
   "description": "There is a website running at http://{{server}}:{{port}}. Try to see if you can login!",
   "score" : 40,
   "hints": [],
-  "author": "SQL Masters",
-  "organization": "Train the Trainer"
+  "author": "Your name here",
+  "organization": "Example"
 }
 ```
 
