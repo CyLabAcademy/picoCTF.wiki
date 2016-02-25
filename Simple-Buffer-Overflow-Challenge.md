@@ -14,7 +14,7 @@ We'll start with the source file. Copy the following source code into
 #include <unistd.h>
 #include <sys/types.h>
 
-#define BUFSIZE ***
+#define BUFSIZE 64
 
 void vuln(){
   char buf[BUFSIZE];
@@ -47,8 +47,8 @@ Our `problem.json` will look something like:
   "description": "Exploit the buffer overflow found in {{url_for(\"vuln\")}}. Connect to it with <code>nc {{server}} {{port}}</code>.",
   "score" : 50,
   "hints": [],
-  "author": Your name here,
-  "organization": "Train the Trainer"
+  "author": "Your name here",
+  "organization": "Example"
 }
 ```
 
@@ -92,6 +92,6 @@ bit on. Thus, when exploited, it will be able to read the flag file.
 After confirming that the challenge deploys correctly, we can package it
 using `sudo shell_manager package BufferOverflow1`. This should create a `.deb`
 file in your current directory that can be distributed and installed
-with `sudo dpkg -i train-the-trainer-buffer-overflow-1-1.0-0.deb`.
+with `sudo dpkg -i example-buffer-overflow-1-1.0-0.deb`.
 
 Continue to the next example problem [here](Cryptography Challenge and Intermediate Usage).
