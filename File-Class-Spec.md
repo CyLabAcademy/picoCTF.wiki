@@ -9,6 +9,22 @@ Specifying only the path will copy the file with the most common permissions and
 the owner and group to the `DEFAULT_USER`. If `user` or `group` are set to a string,
 the files will be copied with that user or group ownership.
 
+### `Directory(path, permissions=0o664, user=None, group=None)`
+
+The `Directory` class can be used to specify explicit permissions on the subdirectories
+of your deployment directory. Note that `File` objects with paths such as `mydir/myfile`
+will create the directory `mydir` with default permissions, owned by `DEFAULT_USER`. This
+class will let you override this default by adding the following to your `files` list
+(for example):
+`Directory("mydir", permissions=0o660)`
+
+### `PreTemplatedFile(path, permissions=0o664)`
+
+The `PreTemplatedFile` constructor is a wrapper around `File` that allows the file
+to be served as it was before templating. This is meant to be used along with the
+`url_for` templating for descriptions by specifying `pre_templated=True`.
+This can be used to censor parts of source code that competitors should not see.
+
 ### `ProtectedFile(path, permissions=0o440)`
 
 The `ProtectedFile` constructor is a wrapper around `File` that provides a mechanism
