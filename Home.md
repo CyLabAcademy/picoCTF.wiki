@@ -1,5 +1,5 @@
 # Welcome to the picoCTF wiki!
-Welcome to the picoCTF-platform wiki!
+Welcome to the picoCTF platform wiki!
 
 Currently a work in progress as everything is transferred over.
 
