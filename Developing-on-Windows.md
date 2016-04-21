@@ -8,3 +8,9 @@ The platform is primarily developed from a linux guest, but there should be noth
     - Experienced on Windows 10
     - Related to [Vagrant Issue #6754](https://github.com/mitchellh/vagrant/issues/6754)
     - Tested solution. Install [Microsoft Visual C++ 2010 SP1 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/confirmation.aspx?id=8328)
+
+- ```ansible local provisioner: * `playbook` does not exist on the guest: C:/picoCTF/ansible/site.yml```
+    - Experienced on Windows 10
+    - Occurs when a machine was unsuccessfully created and the necessary inventory files were not synced over.
+    - Related to [Vagrant PR #6800](https://github.com/mitchellh/vagrant/pull/6800) and should be fixed in Vagrant 1.8.2
+    - Tested solution. Open Virtualbox and manually destroy the machine.
