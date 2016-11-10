@@ -67,9 +67,9 @@ Challenge has some overridable options, specified below.
 
 | Field | Type | Required | Descrtiption |
 |-------|------|----------|--------------|
-| initialize(self)| function | no | This function will be the first to run, so any initial configuration should happen in here. Any variables that need to be templated into files must be set in this function (this process is described later).|
+| generate\_flag(self, random)| function | no | This function is responsible for generating the flag for an instance. The default implementation returns 32 random hex characters. It runs first |
+| initialize(self)| function | no | This function will be the second to run, so any initial configuration should happen in here. Any variables that need to be templated into files must be set in this function (this process is described later).|
 | setup(self) | function | yes, but not if using another base class | This function will run after the other base classes do their internal setup |
-| generate\_flag(self, random)| function | no | This function is responsible for generating the flag for an instance. The default implementation returns 32 random hax characters |
 | files | File list| no | This is a list of [`File`](file-spec.md) objects that specify which files should be copied to the deployment directory |
 
 The `Challenge` class should only be directly extended if the none of the other base classes assist your goals.
