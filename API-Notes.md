@@ -1,5 +1,3 @@
-# API Notes
-
 The purpose of this file is to document the Web API of the picoCTF backend. We
 will use `curl` command lines as demos, and we will show the response as
 formatted by `python -m json.tool`.
