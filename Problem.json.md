@@ -15,4 +15,5 @@ Every problem must contain a problem.json. This file provides metadata about the
 | pkg\_description | String | No | Description for the deb package. Defaults to `desc`. |
 | pkg\_name | String | No | Optional name for the problem package. Defaults to `name`. Check here for the [naming policy](https://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Source). |
 | pkg\_dependencies | List[String] | No | List of package dependencies. Defaults to none. |
+| pip\_python_version| String | No | Python version required by programs in the problem, e.g., "3.6". Defaults to "3". |
 | pip\_requirements | List[String] | No | List of pip requirements for the challenge. Defaults to none. Can alternatively include a `requirements.txt` in your problem directory. |
