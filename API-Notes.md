@@ -63,14 +63,14 @@ curl 'http://192.168.2.2/user/status' --cookie cookie.txt
     "enable_captcha": false,
     "competition_active": true,
     "username": "user8",
-    "tid": <teamid>,
+    "tid": "f894427cc1c571f79da49605ef8b112f",
     "email_verification": true,
     "team_name": "team8",
     "score": 700
   }
 }
 ```
-This route should be called on every refresh of the UI to get the current user/team score.
+This route should be called on every refresh of the UI to get the current user and team score.
 
 ## List opened problems
 
@@ -147,9 +147,21 @@ curl 'http://192.168.2.2/api/problems/all' --cookie cookie.txt
       "category": "General Skills",
       "score": 50
     },
+    {
+      "name": "Reversing Warmup 1",
+      "category": "Reversing",
+      "score": 50
+    },
+```
 
     ...
 
+```
+    {
+      "name": "no args",
+      "category": "Binary Exploitation",
+      "score": 1000
+    }
   ]
 }
 ```
