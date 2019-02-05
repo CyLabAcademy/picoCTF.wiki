@@ -43,6 +43,35 @@ The result of logging-in is the beginning of a new session. Let's inspect the
 Observe that the CSRF `token` value is `4c83f058388147ce83915d33bcd5f8c6` in
 this session. (The CSRF token is supposed to change at every login.)
 
+## Player Status
+
+To get the status of the player as well as certain competition configuration elements, we request the `/user/status` route:
+
+```bash
+curl 'http://192.168.2.2/user/status' --cookie cookie.txt
+```
+```json
+{
+  "status": 1,
+  "message": null,
+  "data": {
+    "logged_in": true,
+    "admin": false,
+    "teacher": false,
+    "enable_teachers": true,
+    "enable_feedback": true,
+    "enable_captcha": false,
+    "competition_active": true,
+    "username": "user8",
+    "tid": <teamid>,
+    "email_verification": true,
+    "team_name": "team8",
+    "score": 700
+  }
+}
+```
+This route should be called on every refresh of the UI to get the current user/team score.
+
 ## List opened problems
 
 To get a list of opened problems, we request the `/problems` route:
@@ -88,6 +117,62 @@ curl 'http://192.168.2.2/api/problems' --cookie cookie.txt
 
 Since this user is new, so far we see one opened problem. Note that the `pid` of
 this problem is `1bef644c399e10a3f35fecdbf590bd0c`.
+
+We may add a specification in the route to return only opened problems of a specific category `/problems/category/<category_name`, e.g. `/problems/category/Reversing`.
+
+## Additional problem-listing routes
+
+We request the `/problems/all` or `/problems/all/category/<category_name>` routes to retrieve a basic list of *all* problems including locked and not-yet visible, with `name`, `category`, and `score` values.
+
+```bash
+curl 'http://192.168.2.2/api/problems/all' --cookie cookie.txt
+```
+```json
+{
+  "status": 1,
+  "message": null,
+  "data": [
+    {
+      "name": "Forensics Warmup 1",
+      "category": "Forensics",
+      "score": 50
+    },
+    {
+      "name": "Forensics Warmup 2",
+      "category": "Forensics",
+      "score": 50
+    },
+    {
+      "name": "General Warmup 1",
+      "category": "General Skills",
+      "score": 50
+    },
+
+    ...
+
+  ]
+}
+```
+
+We request the `/problems/count` or `/problems/count/category/<category_name>` routes to get a count of problems in each category.
+
+```bash
+curl 'http://192.168.2.2/api/problems/count' --cookie cookie.txt
+```
+```json
+{
+  "status": 1,
+  "message": null,
+  "data": {
+    "General Skills": 21,
+    "Cryptography": 17,
+    "Binary Exploitation": 20,
+    "Web Exploitation": 18,
+    "Reversing": 17,
+    "Forensics": 15
+  }
+}
+```
 
 ## Submit flag
 
