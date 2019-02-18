@@ -2,6 +2,34 @@ The purpose of this file is to document the Web API of the picoCTF backend. We
 will use `curl` command lines as demos, and we will show the response as
 formatted by `python -m json.tool`.
 
+### List of API routes 
+
+GET 
+```
+- /problems/
+- /problems/<problem_id>
+- /problems/category/<category_name>
+- /problems/all
+- /problems/all/category/<category_name>
+- /problems/count
+- /problems/count/<category_name>
+- /problems/feedback/reviewed
+- /problems/solved
+- /problems/unlocked
+- /team/score
+- /user/extdata
+- /user/login
+- /user/logout
+- /user/status
+```
+POST
+```
+- /problems/feedback
+- /problems/submit
+- /user/extdata
+- /user/login
+```
+
 ## Login
 
 Starting with a fresh directory, we simulate a login event:
