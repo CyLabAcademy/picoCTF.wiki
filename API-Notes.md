@@ -98,7 +98,24 @@ curl 'http://192.168.2.2/user/status' --cookie cookie.txt
   }
 }
 ```
-This route should be called on every refresh of the UI to get the current user and team score.
+This route should be called to establish initial player status, and at interval based on changes to the player's team and the competition active period. 
+
+## Updating Score
+
+For a simple route to update the player and team score, we use the `/team/score` route. Note that all players on a team share the same score, and a player who has not committed the action of joining or creating a team may still use this route.
+
+```bash
+curl 'http://192.168.2.2/team/score' --cookie cookie.txt
+```
+```json
+{
+    "status": 1,
+    "message": null,
+    "data": {
+        "score": 700
+    }
+}
+```
 
 ## List opened problems
 
