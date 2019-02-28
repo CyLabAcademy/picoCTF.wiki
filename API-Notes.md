@@ -76,7 +76,7 @@ this session. (The CSRF token is supposed to change at every login.)
 To get the status of the player as well as certain competition configuration elements, we request the `/user/status` route:
 
 ```bash
-curl 'http://192.168.2.2/user/status' --cookie cookie.txt
+curl 'http://192.168.2.2/api/user/status' --cookie cookie.txt
 ```
 ```json
 {
@@ -100,12 +100,12 @@ curl 'http://192.168.2.2/user/status' --cookie cookie.txt
 ```
 This route should be called to establish initial player status, and at interval based on changes to the player's team and the competition active period. 
 
-## Updating Score
+## Getting Updated Score
 
-For a simple route to update the player and team score, we use the `/team/score` route. Note that all players on a team share the same score, and a player who has not committed the action of joining or creating a team may still use this route.
+For a simple route to get updated player and team score, we use the `/team/score` route. Note that all players on a team share the same score, and a player who has not committed the action of joining or creating a team may still use this route.
 
 ```bash
-curl 'http://192.168.2.2/team/score' --cookie cookie.txt
+curl 'http://192.168.2.2/api/team/score' --cookie cookie.txt
 ```
 ```json
 {
