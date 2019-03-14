@@ -1,7 +1,7 @@
 # Welcome to the picoCTF wiki!
 This project is currently under active development and changes frequently. Please report any inconsistencies you find in our documentation so we may rectify quickly to help other people interested in this project.
 
-This wiki mainly provides information on [setting up the platform](Set-Up) and [adding your own challenges](Adding-Your-Own-Content).
+This wiki mainly provides information on creating cyber-security related CTF challenges and hosting them using the picoCTF platform. [WIP:ltj] [adding your own challenges](Adding-Your-Own-Content).
 
 ## picoCTF platform Overview
 
