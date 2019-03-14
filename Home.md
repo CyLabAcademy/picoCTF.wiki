@@ -1,11 +1,11 @@
 # Welcome to the picoCTF wiki!
-Welcome to the picoCTF platform wiki!
+This project is currently under active development and changes frequently. Please report any inconsistencies you find in our documentation so we may rectify quickly to help other people interested in this project.
 
-Currently a work in progress as everything is transferred over.
+This wiki mainly provides information on [setting up the platform](Set-Up) and [adding your own challenges](Adding-Your-Own-Content).
 
 ## picoCTF platform Overview
 
-The picoCTF platform has two main components: the shell servers and the web server. The Wiki mainly provides information on [setting up the platform](Set-Up) and [adding your own challenges](Adding-Your-Own-Content).
+The picoCTF platform has two main components: the shell servers and the web server.
 
 ## Shell Servers
 
