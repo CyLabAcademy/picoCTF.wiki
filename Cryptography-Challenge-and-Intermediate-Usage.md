@@ -106,4 +106,4 @@ Now our problem is ready to be tested. As described on the
 `sudo shell_manager deploy -d directory_name` to generate a test instance,
 then run `sudo shell_manager package directory_name` to package it as a `.deb`.
 
-Click [here](PHP Web Challenge and Advanced Usage) to continue to the next example problem.
+Click [here](PHP-Web-Challenge-and-Advanced-Usage) to continue to the next example problem.
