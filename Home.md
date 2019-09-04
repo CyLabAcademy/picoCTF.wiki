@@ -9,13 +9,11 @@ The picoCTF platform has two main components: the shell servers and the web serv
 
 ## Shell Servers
 
-The shell servers are responsible for installing problems and generating instances. The problem
-files and services will be available on this server only. A competition can have multiple
-shell servers that each have their own sets of problems and instances. The `shell_manager`
-utility is used to setup these servers.
+The shell servers are responsible for hosting problems and providing a shell for competitors. The problem
+files and services will be available on this server only. A competition can be configured to have multiple
+shell servers, each hosting their own copy of the problem instances, in order to distribute user load. The `shell_manager` utility is used to configure these servers.
 
-Upon installing the `shell_manager`, each shell server will run its own web shell, allowing
-users to connect to SSH from the website. The shell server is set up to authenticate users
+If the shell servers are provisioned using the provided Ansible playbooks, a web shell will also be installed, allowing users to connect via SSH from the website. The shell server is set up to authenticate users
 using the same credentials as the web server.
 
 ## Web Server
