@@ -1,4 +1,4 @@
-This section will give information on the basics needed for a quick set up of the picoCTF-platform.
+This section will give information on the basics needed for a quick set up of the picoCTF platform.
 
 ## Quick Start
 Note: This information is included in the README.md file for picoCTF.
