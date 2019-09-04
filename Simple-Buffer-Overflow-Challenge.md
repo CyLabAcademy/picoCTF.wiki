@@ -48,7 +48,8 @@ Our `problem.json` will look something like:
   "score" : 50,
   "hints": [],
   "author": "Your name here",
-  "organization": "Example"
+  "organization": "Example",
+  "event": "Sample"
 }
 ```
 
