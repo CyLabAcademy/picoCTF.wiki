@@ -91,19 +91,18 @@ templating in our description.
   "hints": [],
   "score" : 70,
   "author": "Your name here",
-  "organization": "Example"
+  "organization": "Example",
+  "event": "Sample"
 }
 ```
 
 In the description, we have templated `{{server}}` and `{{port}}`. These are both implicitly
 set by the Inheritance API. Additionally, we have templated `{{url_for('ecb.py')}}`. This will
-generate a download link for this file to distribute to the participants. Remeber that it will
+generate a download link for this file to distribute to the participants. Remember that it will
 serve the templated version of this file, so the `welcome_message` will already be in the source.
 This is why we didn't template the flag and key into the source code.
 
 Now our problem is ready to be tested. As described on the
-[Binary Exploitation Example](Simple Buffer Overflow Challenge), we can run
-`sudo shell_manager deploy -d directory_name` to generate a test instance,
-then run `sudo shell_manager package directory_name` to package it as a `.deb`.
+[Binary Exploitation Example](Simple Buffer Overflow Challenge), we must first install it (`sudo shell_manager install <problem-directory>`) and can then create a test instance (`sudo shell_manager deploy -d <installed-problem-name>`).
 
 Click [here](PHP-Web-Challenge-and-Advanced-Usage) to continue to the next example problem.
