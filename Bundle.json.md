@@ -3,17 +3,9 @@ A bundle is outlined by a json file, similar to a problem.json. The specificatio
 | Field | Datatype | Required | Description |
 |-------|----------|----------|-------------|
 | author | String | Yes | Author of the bundle. |
-| problems | List[String] | Yes | Problem package names to be included in the bundle. |
 | name | String | Yes | The name of the bundle. |
-| description | String Template | Yes | Description for the bundle. Becomes the package description. |
-| categories | List[String] | Yes | Related categories to the bundle. |
-| version | String | No | Version string for the problem. Defaults to "1.0.0". |
-| tags | List[String] | No | Minor descriptors for the bundle. |
-| organization | String | No | Organization that the bundle identifies with. |
+| description | String Template | Yes | Description for the bundle. |
 | dependencies | Weightmap (See Below) | No | A Weightmap specifying the problem unlocking dependencies |
-
-
-## Weightmaps
 
 As shown in the above specification, problem unlocking is specified by the bundle.
 The `dependencies` field in the `bundle.json` is a weightmap specifying how problems
