@@ -5,6 +5,7 @@ Every problem must contain a problem.json. This file provides metadata about the
 | author | String | Yes | Author of the problem. |
 | score | Int | Yes | Points gained for solving the problem. |
 | name | String | Yes | The title of the problem on the competition page. |
+| event | String | Yes | The event in which this problem appears, such as "picoCTF 2019." |
 | description | String Template | Yes | Description for the problem. jinja2 template. |
 | category | String | Yes | Category of the problem. |
 | hints | List[String] | Yes | Additional help to the problem. |
