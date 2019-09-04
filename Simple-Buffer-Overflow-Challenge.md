@@ -75,11 +75,9 @@ It's worth noting the following points:
   specified in our `problem.json`.
 
 Now that we have all of the files we need, we can try to generate a test
-instance. From the directory above `BufferOverflow1`, run
-`sudo shell_manager deploy -d BufferOverflow1`.
+instance. First, we must install the problem onto the shell server. From the directory above `BufferOverflow1`, run `sudo shell_manager install BufferOverflow1`. Your buffer overflow problem should now appear in the `sudo shell_manager status` problem listing, with 0 current instances. A new, unique name containing a hash will be assigned to your problem upon installation.
 
-If there are no errors, this command should output a directory storing the deployed files. Running
-`sudo ls -l` on the deployment directory should yield the following:
+You can now perform a dry-run deployment of the problem to verify the templated instance output. Run `sudo shell_manager deploy -d <installed-problem-name>` and the location of a staging directory for your problem instance will be provided. Listing the contents of that directory should yield:
 
 ```
 -r--r----- 1 hacksports 1230   32 Jul 20 20:09 flag.txt
@@ -89,9 +87,6 @@ If there are no errors, this command should output a directory storing the deplo
 As expected, we have a vulnerable binary named `vuln` that has the setgid
 bit on. Thus, when exploited, it will be able to read the flag file.
 
-After confirming that the challenge deploys correctly, we can package it
-using `sudo shell_manager package BufferOverflow1`. This should create a `.deb`
-file in your current directory that can be distributed and installed
-with `sudo dpkg -i example-buffer-overflow-1-1.0-0.deb`.
+After confirming that the instance was created successfully, we can deploy a real instance of the problem by forgoing the `-d` flag: `sudo shell_manager deploy <installed-problem-name>`. Real problem instances will appear within the `/problems` directory, and `sudo shell_manager status` will note the current number of instances.
 
 Continue to the next example problem [here](Cryptography-Challenge-and-Intermediate-Usage).
